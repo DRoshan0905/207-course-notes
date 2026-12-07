@@ -31,12 +31,23 @@ interface Borrowable {
   + getLoanPeriod() : int
 }
 
-class Book
-class DVD
-class ReferenceItem
-class Member
-class Librarian
-class Hold
+class Book {
+}
+
+class DVD {
+}
+
+class ReferenceItem {
+}
+
+class Member {
+}
+
+class Librarian {
+}
+
+class Hold {
+}
 
 Item <|-- Book
 Item <|-- DVD
